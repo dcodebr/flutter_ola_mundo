@@ -18,7 +18,7 @@ oficial.
 
 ## Informações do Desenvolvedor
 
-- **GitHub do projeto**: [https://github.com/dcodebr/vincipizza](https://github.com/dcodebr/vincipizza)
+- **GitHub do projeto**: [https://github.com/dcodebr/flutter_ola_mundo](https://github.com/dcodebr/vincipizza)
 - **LinkedIn do desenvolvedor**: [https://www.linkedin.com/in/alexdiegorocha/](https://www.linkedin.com/in/alexdiegorocha/)
 
 Ao utilizar este aplicativo, você declara estar ciente e de acordo com os termos acima.
